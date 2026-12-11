@@ -582,16 +582,16 @@
     <div class="container my-5">
         <ul class="nav nav-tabs" id="departmentTabs" role="tablist">
             <li class="nav-item" role="presentation">
-                <button class="nav-link active" id="overview-tab" data-bs-toggle="tab"
+                <button class="nav-link active" id="specialists-tab" data-bs-toggle="tab"
+                    data-bs-target="#specialists-tab-pane" type="button" role="tab">Our Specialists</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="overview-tab" data-bs-toggle="tab"
                     data-bs-target="#overview-tab-pane" type="button" role="tab">Overview</button>
             </li>
             <li class="nav-item" role="presentation">
                 <button class="nav-link" id="services-tab" data-bs-toggle="tab" data-bs-target="#services-tab-pane"
                     type="button" role="tab">Our Services</button>
-            </li>
-            <li class="nav-item" role="presentation">
-                <button class="nav-link" id="specialists-tab" data-bs-toggle="tab"
-                    data-bs-target="#specialists-tab-pane" type="button" role="tab">Our Specialists</button>
             </li>
             <li class="nav-item" role="presentation">
                 <button class="nav-link" id="blog-tab" data-bs-toggle="tab" data-bs-target="#blog-tab-pane"
@@ -601,7 +601,7 @@
 
         <div class="tab-content pt-4" id="departmentTabsContent">
 
-            <div class="tab-pane fade show active" id="overview-tab-pane" role="tabpanel">
+            <div class="tab-pane fade" id="overview-tab-pane" role="tabpanel">
                 <div class="row">
                     <div class="col-lg-12">
                         {% if overview %}
@@ -685,7 +685,7 @@
                 </div>
             </div>
 
-            <div class="tab-pane fade" id="specialists-tab-pane" role="tabpanel">
+            <div class="tab-pane fade show active" id="specialists-tab-pane" role="tabpanel">
                 <div class="container p-0">
                     <div class="row g-4">
                         {% for doctor in doctors %}
