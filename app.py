@@ -196,6 +196,147 @@ def best_ent_surgeon():
         blogs=blogs
     )
 
+@app.route('/best-orthopaedic-doctor-in-electronic-city')
+def best_orthopaedic_doctor():
+    doctors = Doctor.query.filter_by(is_active=True).all()
+
+    testimonials = Testimonial.query.filter_by(is_active=True).options(
+        joinedload(Testimonial.doctor)
+    ).order_by(Testimonial.created_at.desc()).all()
+
+    blogs = Blog.query.filter_by(is_active=True)\
+        .order_by(Blog.created_at.desc())\
+        .limit(5)\
+        .all()
+
+    return render_template(
+        'seopages/best-orthopaedic-doctor-in-electronic-city.html',
+        doctors=doctors,
+        testimonials=testimonials,
+        blogs=blogs
+    )
+
+@app.route('/neurosurgeon-in-sarjapur-road')
+def neurosurgeon():
+    doctors = Doctor.query.filter_by(is_active=True).all()
+
+    testimonials = Testimonial.query.filter_by(is_active=True).options(
+        joinedload(Testimonial.doctor)
+    ).order_by(Testimonial.created_at.desc()).all()
+
+    blogs = Blog.query.filter_by(is_active=True)\
+        .order_by(Blog.created_at.desc())\
+        .limit(5)\
+        .all()
+
+    return render_template(
+        'seopages/neurosurgeon-in-sarjapur-road.html',
+        doctors=doctors,
+        testimonials=testimonials,
+        blogs=blogs
+    )
+
+@app.route('/paediatricians-in-hsr-layout-bengaluru')
+def paediatricians():
+    doctors = Doctor.query.filter_by(is_active=True).all()
+
+    testimonials = Testimonial.query.filter_by(is_active=True).options(
+        joinedload(Testimonial.doctor)
+    ).order_by(Testimonial.created_at.desc()).all()
+
+    blogs = Blog.query.filter_by(is_active=True)\
+        .order_by(Blog.created_at.desc())\
+        .limit(5)\
+        .all()
+
+    return render_template(
+        'seopages/paediatricians-in-hsr-layout-bengaluru.html',
+        doctors=doctors,
+        testimonials=testimonials,
+        blogs=blogs
+    )
+
+@app.route('/paediatricians-in-sarjapur-road-bengaluru')
+def paediatricians_sarjapur():
+    doctors = Doctor.query.filter_by(is_active=True).all()
+
+    testimonials = Testimonial.query.filter_by(is_active=True).options(
+        joinedload(Testimonial.doctor)
+    ).order_by(Testimonial.created_at.desc()).all()
+
+    blogs = Blog.query.filter_by(is_active=True)\
+        .order_by(Blog.created_at.desc())\
+        .limit(5)\
+        .all()
+
+    return render_template(
+        'seopages/paediatricians-in-sarjapur-road-bengaluru.html',
+        doctors=doctors,
+        testimonials=testimonials,
+        blogs=blogs
+    )
+
+@app.route('/plastic-surgery-hospital-in-sarjapur-road')
+def plastic_surgery():
+    doctors = Doctor.query.filter_by(is_active=True).all()
+
+    testimonials = Testimonial.query.filter_by(is_active=True).options(
+        joinedload(Testimonial.doctor)
+    ).order_by(Testimonial.created_at.desc()).all()
+
+    blogs = Blog.query.filter_by(is_active=True)\
+        .order_by(Blog.created_at.desc())\
+        .limit(5)\
+        .all()
+
+    return render_template(
+        'seopages/plastic-surgery-hospital-in-sarjapur-road.html',
+        doctors=doctors,
+        testimonials=testimonials,
+        blogs=blogs
+    )
+
+
+@app.route('/general-physician-in-sarjapur-road-bangalore')
+def general_physician_():
+    doctors = Doctor.query.filter_by(is_active=True).all()
+
+    testimonials = Testimonial.query.filter_by(is_active=True).options(
+        joinedload(Testimonial.doctor)
+    ).order_by(Testimonial.created_at.desc()).all()
+
+    blogs = Blog.query.filter_by(is_active=True)\
+        .order_by(Blog.created_at.desc())\
+        .limit(5)\
+        .all()
+
+    return render_template(
+        'seopages/general-physician-in-sarjapur-road-bangalore.html',
+        doctors=doctors,
+        testimonials=testimonials,
+        blogs=blogs
+    )
+
+@app.route('/spine-surgery-hospital-in-sarjapur-road')
+def spine_surgery():
+    doctors = Doctor.query.filter_by(is_active=True).all()
+
+    testimonials = Testimonial.query.filter_by(is_active=True).options(
+        joinedload(Testimonial.doctor)
+    ).order_by(Testimonial.created_at.desc()).all()
+
+    blogs = Blog.query.filter_by(is_active=True)\
+        .order_by(Blog.created_at.desc())\
+        .limit(5)\
+        .all()
+
+    return render_template(
+        'seopages/spine-surgery-hospital-in-sarjapur-road.html',
+        doctors=doctors,
+        testimonials=testimonials,
+        blogs=blogs
+    )
+
 @app.route('/neurologist-in-hsr-layout-bangalore')
 def neurologist():
     doctors = Doctor.query.filter_by(is_active=True).all()
